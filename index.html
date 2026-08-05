@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Neon Scoop — Sorveteria Vegana Cyberpunk</title>
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=JetBrains+Mono:wght@300;400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- PARTÍCULAS DE FUNDO -->
+    <canvas id="particles-canvas"></canvas>
+
+    <!-- HEADER / NAV -->
+    <header class="header">
+        <div class="container header__inner">
+            <a href="#" class="logo">
+                <span class="logo__icon">✦</span>
+                <span class="logo__text">NEON SCOOP</span>
+            </a>
+            <nav class="nav" id="nav">
+                <ul class="nav__list">
+                    <li><a href="#sabores" class="nav__link">Sabores</a></li>
+                    <li><a href="#sobre" class="nav__link">Sobre</a></li>
+                    <li><a href="#contato" class="nav__link">Contato</a></li>
+                </ul>
+            </nav>
+            <button class="menu-toggle" id="menuToggle" aria-label="Abrir menu">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </header>
+
+    <!-- HERO -->
+    <section class="hero" id="hero">
+        <div class="container hero__inner">
+            <div class="hero__content">
+                <h1 class="hero__title">
+                    <span class="glitch" data-text="SORVETE">SORVETE</span>
+                    <span class="hero__title--accent">VEGANO</span>
+                </h1>
+                <p class="hero__subtitle">Sabor que conecta o orgânico ao digital.<br>100% vegetal. 0% crueldade. 100% neon.</p>
+                <div class="hero__actions">
+                    <a href="#sabores" class="btn btn--primary">VER SABORES</a>
+                    <a href="#sobre" class="btn btn--ghost">CONHEÇA</a>
+                </div>
+            </div>
+            <div class="hero__visual">
+                <div class="hero__cube" id="heroCube">
+                    <div class="cube__face cube__face--front">🍦</div>
+                    <div class="cube__face cube__face--back">🌱</div>
+                    <div class="cube__face cube__face--right">💜</div>
+                    <div class="cube__face cube__face--left">💚</div>
+                    <div class="cube__face cube__face--top">💙</div>
+                    <div class="cube__face cube__face--bottom">🧡</div>
+                </div>
+            </div>
+        </div>
+        <div class="hero__scanline"></div>
+    </section>
+
+    <!-- SABORES -->
+    <section class="sabores section" id="sabores">
+        <div class="container">
+            <div class="section__header">
+                <span class="section__tag">// SABORES</span>
+                <h2 class="section__title">Cardápio <span class="accent">Veg_Cibernético</span></h2>
+                <p class="section__desc">Sorvetes artesanais feitos com leites vegetais, frutas frescas e ingredientes orgânicos.</p>
+            </div>
+            <div class="sabores__grid" id="saboresGrid">
+                <!-- gerado via JS -->
+            </div>
+        </div>
+    </section>
+
+    <!-- SOBRE -->
+    <section class="sobre section" id="sobre">
+        <div class="container">
+            <div class="section__header">
+                <span class="section__tag">// SOBRE</span>
+                <h2 class="section__title">A <span class="accent">Revolução</span> é Gelada</h2>
+            </div>
+            <div class="sobre__content">
+                <div class="sobre__text">
+                    <p>Nascemos nos arranha-céus iluminados por néon, onde a tecnologia encontra a natureza. Acreditamos que um futuro melhor é possível — e delicioso.</p>
+                    <p>Todos os nossos sorvetes são 100% veganos, sem glúten, sem conservantes artificiais e feitos com ingredientes de comércio justo. Cada colherada é um passo em direção a um planeta mais sustentável.</p>
+                    <ul class="sobre__features">
+                        <li>🌱 100% Vegetal</li>
+                        <li>🚫 Sem glúten</li>
+                        <li>🌍 Comércio justo</li>
+                        <li>♻️ Embalagens biodegradáveis</li>
+                    </ul>
+                </div>
+                <div class="sobre__stats">
+                    <div class="stat">
+                        <span class="stat__number" data-target="15">0</span>
+                        <span class="stat__label">Sabores</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat__number" data-target="8">0</span>
+                        <span class="stat__label">Unidades</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat__number" data-target="50">0</span>
+                        <span class="stat__label">Mil clientes</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CONTATO -->
+    <section class="contato section" id="contato">
+        <div class="container">
+            <div class="section__header">
+                <span class="section__tag">// CONTATO</span>
+                <h2 class="section__title">Conecte-se <span class="accent">Conosco</span></h2>
+            </div>
+            <div class="contato__content">
+                <form class="contato__form" id="contatoForm">
+                    <div class="form__group">
+                        <input type="text" id="nome" placeholder=" " required>
+                        <label for="nome">Nome</label>
+                    </div>
+                    <div class="form__group">
+                        <input type="email" id="email" placeholder=" " required>
+                        <label for="email">E-mail</label>
+                    </div>
+                    <div class="form__group">
+                        <textarea id="mensagem" rows="4" placeholder=" " required></textarea>
+                        <label for="mensagem">Mensagem</label>
+                    </div>
+                    <button type="submit" class="btn btn--primary btn--full">ENVIAR →</button>
+                </form>
+                <div class="contato__info">
+                    <div class="info__item">
+                        <span class="info__icon">📍</span>
+                        <p>Rua Neon, 42 — Centro<br>São Paulo, SP</p>
+                    </div>
+                    <div class="info__item">
+                        <span class="info__icon">📧</span>
+                        <p>ola@neonscoop.veg</p>
+                    </div>
+                    <div class="info__item">
+                        <span class="info__icon">📱</span>
+                        <p>(11) 99999-8888</p>
+                    </div>
+                    <div class="info__social">
+                        <a href="#" class="social__link" aria-label="Instagram">📷</a>
+                        <a href="#" class="social__link" aria-label="Twitter">🐦</a>
+                        <a href="#" class="social__link" aria-label="TikTok">🎵</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="container footer__inner">
+            <p class="footer__copy">© 2025 NEON SCOOP — Todos os direitos reservados.</p>
+            <p class="footer__tag">✦ Feito com amor vegetal ✦</p>
+        </div>
+    </footer>
+
+    <script src="assets/js/main.js"></script>
+</body>
+</html>
