@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#1a5c3a"/>
+      <stop offset="100%" style="stop-color:#0a2e1a"/>
+    </linearGradient>
+    <linearGradient id="matcha" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#4caf50"/>
+      <stop offset="100%" style="stop-color:#2e7d32"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="400" fill="url(#bg)"/>
+  <circle cx="200" cy="210" r="110" fill="url(#matcha)"/>
+  <circle cx="200" cy="210" r="110" fill="none" stroke="#00f0ff" stroke-width="3" opacity="0.5"/>
+  <path d="M200 130 L220 170 L200 160 L180 170 Z" fill="#a5d6a7" opacity="0.7"/>
+  <path d="M200 170 L225 210 L200 200 L175 210 Z" fill="#a5d6a7" opacity="0.7"/>
+  <path d="M200 210 L230 250 L200 240 L170 250 Z" fill="#a5d6a7" opacity="0.7"/>
+  <text x="200" y="370" text-anchor="middle" font-family="monospace" font-size="20" fill="#fff" opacity="0.9">MATCHA</text>
+</svg>

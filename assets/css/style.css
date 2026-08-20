@@ -813,3 +813,73 @@ img { max-width: 100%; display: block; }
         text-align: center;
     }
 }
+
+/* ============================================
+   TOAST (feedback visual)
+   ============================================ */
+.toast {
+    position: fixed;
+    bottom: 24px;
+    left: 50%;
+    transform: translateX(-50%) translateY(20px);
+    padding: 14px 28px;
+    border-radius: 10px;
+    font-family: var(--font-mono);
+    font-size: 0.9rem;
+    letter-spacing: 0.5px;
+    color: #fff;
+    z-index: 1000;
+    opacity: 0;
+    transition: opacity 0.4s ease, transform 0.4s ease;
+    pointer-events: none;
+    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.4);
+    border: 1px solid;
+}
+
+.toast--visible {
+    opacity: 1;
+    transform: translateX(-50%) translateY(0);
+}
+
+.toast--success {
+    background: rgba(0, 255, 136, 0.15);
+    border-color: var(--accent-green);
+    color: var(--accent-green);
+    box-shadow: 0 0 20px rgba(0, 255, 136, 0.2);
+}
+
+.toast--error {
+    background: rgba(255, 0, 80, 0.15);
+    border-color: #ff0050;
+    color: #ff5070;
+    box-shadow: 0 0 20px rgba(255, 0, 80, 0.2);
+}
+
+/* ============================================
+   ACESSIBILIDADE — prefers-reduced-motion
+   ============================================ */
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+        scroll-behavior: auto !important;
+    }
+
+    .hero__cube {
+        animation: none;
+        transform: rotateX(20deg) rotateY(20deg);
+    }
+
+    .logo__icon {
+        animation: none;
+    }
+
+    .glitch::before,
+    .glitch::after {
+        animation: none;
+        display: none;
+    }
+}

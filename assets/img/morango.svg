@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#ff2d78"/>
+      <stop offset="100%" style="stop-color:#7a1fa2"/>
+    </linearGradient>
+    <linearGradient id="berry" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#ff5e8a"/>
+      <stop offset="100%" style="stop-color:#e0115f"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="400" fill="url(#bg)"/>
+  <circle cx="200" cy="210" r="110" fill="url(#berry)"/>
+  <path d="M200 100 L185 140 L215 140 Z" fill="#2ecc71"/>
+  <circle cx="160" cy="180" r="8" fill="#ffd700" opacity="0.8"/>
+  <circle cx="230" cy="200" r="8" fill="#ffd700" opacity="0.8"/>
+  <circle cx="180" cy="250" r="8" fill="#ffd700" opacity="0.8"/>
+  <circle cx="220" cy="160" r="8" fill="#ffd700" opacity="0.8"/>
+  <text x="200" y="370" text-anchor="middle" font-family="monospace" font-size="20" fill="#fff" opacity="0.9">MORANGO</text>
+</svg>

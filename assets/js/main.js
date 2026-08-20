@@ -110,49 +110,49 @@ document.addEventListener('DOMContentLoaded', () => {
     // ==========================================
     const sabores = [
         {
-            img: 'https://images.unsplash.com/photo-1501443762994-82bd5dace89a?w=400&h=400&fit=crop&crop=center',
+            img: 'assets/img/morango.svg',
             nome: 'Morango Cibernético',
             desc: 'Morango orgânico com leite de coco e um toque de hibisco.',
             tag: 'Frutas'
         },
         {
-            img: 'https://images.unsplash.com/photo-1563805042-7684c019e1cb?w=400&h=400&fit=crop&crop=center',
+            img: 'assets/img/chocolate.svg',
             nome: 'Chocolate Algorítmico',
             desc: 'Cacau 70% com leite de amêndoas e nibs de cacau.',
             tag: 'Clássico'
         },
         {
-            img: 'https://images.unsplash.com/photo-1551024506-0bccd828d307?w=400&h=400&fit=crop&crop=center',
+            img: 'assets/img/matcha.svg',
             nome: 'Matcha Matrix',
             desc: 'Matcha cerimonial com leite de aveia e hortelã.',
             tag: 'Premium'
         },
         {
-            img: 'https://images.unsplash.com/photo-1560008581-09826c1de69e?w=400&h=400&fit=crop&crop=center',
+            img: 'assets/img/manga.svg',
             nome: 'Manga Neon',
             desc: 'Manga fresca com maracujá e um toque de gengibre.',
             tag: 'Frutas'
         },
         {
-            img: 'https://images.unsplash.com/photo-1572490122747-3968b75cc699?w=400&h=400&fit=crop&crop=center',
+            img: 'assets/img/blueberry.svg',
             nome: 'Blueberry Glitch',
             desc: 'Mirtilo silvestre com leite de castanha e limão.',
             tag: 'Frutas'
         },
         {
-            img: 'https://images.unsplash.com/photo-1505394033641-40f6ad2718b2?w=400&h=400&fit=crop&crop=center',
+            img: 'assets/img/coco.svg',
             nome: 'Coco Synthwave',
             desc: 'Coco queimado com leite de coco e raspas de laranja.',
             tag: 'Premium'
         },
         {
-            img: 'https://images.unsplash.com/photo-1596566820772-7b5f0b0f2b2a?w=400&h=400&fit=crop&crop=center',
+            img: 'assets/img/pistache.svg',
             nome: 'Pistache Pixel',
             desc: 'Pistache italiano com leite de arroz e baunilha.',
             tag: 'Premium'
         },
         {
-            img: 'https://images.unsplash.com/photo-1570197785657-0e21c3b6e7f0?w=400&h=400&fit=crop&crop=center',
+            img: 'assets/img/banana.svg',
             nome: 'Banana Split 2.0',
             desc: 'Banana caramelizada com cacau e castanha-do-pará.',
             tag: 'Clássico'
@@ -232,7 +232,7 @@ document.addEventListener('DOMContentLoaded', () => {
             const mensagem = document.getElementById('mensagem').value.trim();
 
             if (!nome || !email || !mensagem) {
-                alert('Preencha todos os campos.');
+                showToast('⚠️ Preencha todos os campos.', 'error');
                 return;
             }
 
@@ -244,6 +244,7 @@ document.addEventListener('DOMContentLoaded', () => {
             setTimeout(() => {
                 btn.textContent = '✓ ENVIADO!';
                 btn.style.background = 'linear-gradient(135deg, #00ff88, #00cc66)';
+                showToast('✓ Mensagem enviada com sucesso!', 'success');
                 setTimeout(() => {
                     btn.textContent = originalText;
                     btn.style.background = '';
@@ -252,6 +253,28 @@ document.addEventListener('DOMContentLoaded', () => {
                 }, 2000);
             }, 1200);
         });
+    }
+
+    // ==========================================
+    // 4.1 TOAST (feedback visual)
+    // ==========================================
+    function showToast(message, type = 'success') {
+        const existing = document.querySelector('.toast');
+        if (existing) existing.remove();
+
+        const toast = document.createElement('div');
+        toast.className = `toast toast--${type}`;
+        toast.textContent = message;
+        document.body.appendChild(toast);
+
+        requestAnimationFrame(() => {
+            toast.classList.add('toast--visible');
+        });
+
+        setTimeout(() => {
+            toast.classList.remove('toast--visible');
+            setTimeout(() => toast.remove(), 400);
+        }, 3000);
     }
 
     // ==========================================
@@ -288,5 +311,4 @@ document.addEventListener('DOMContentLoaded', () => {
         lastScroll = currentScroll;
     });
 
-    console.log('✦ NEON SCOOP — Sistema iniciado ✦');
 });
