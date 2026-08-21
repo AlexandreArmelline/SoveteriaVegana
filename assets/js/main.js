@@ -106,53 +106,53 @@ document.addEventListener('DOMContentLoaded', () => {
     });
 
     // ==========================================
-    // 2. CARDÁPIO (SABORES) — FOTOS REAIS
+    // 2. CARDÁPIO (SABORES) — FOTOS GRATUITAS (Unsplash)
     // ==========================================
     const sabores = [
         {
-            img: 'assets/img/morango.svg',
+            img: 'https://images.unsplash.com/photo-1563805042-7684c019e1cb?auto=format&fit=crop&w=600&q=80',
             nome: 'Morango Cibernético',
             desc: 'Morango orgânico com leite de coco e um toque de hibisco.',
             tag: 'Frutas'
         },
         {
-            img: 'assets/img/chocolate.svg',
+            img: 'https://images.unsplash.com/photo-1563805042-7684c019e1cb?auto=format&fit=crop&w=600&q=80',
             nome: 'Chocolate Algorítmico',
             desc: 'Cacau 70% com leite de amêndoas e nibs de cacau.',
             tag: 'Clássico'
         },
         {
-            img: 'assets/img/matcha.svg',
+            img: 'https://images.unsplash.com/photo-1516559828984-fb3b99548b21?auto=format&fit=crop&w=600&q=80',
             nome: 'Matcha Matrix',
             desc: 'Matcha cerimonial com leite de aveia e hortelã.',
             tag: 'Premium'
         },
         {
-            img: 'assets/img/manga.svg',
+            img: 'https://images.unsplash.com/photo-1501443762994-82bd5dace89a?auto=format&fit=crop&w=600&q=80',
             nome: 'Manga Neon',
             desc: 'Manga fresca com maracujá e um toque de gengibre.',
             tag: 'Frutas'
         },
         {
-            img: 'assets/img/blueberry.svg',
+            img: 'https://images.unsplash.com/photo-1497034825429-c343d7c6a68f?auto=format&fit=crop&w=600&q=80',
             nome: 'Blueberry Glitch',
             desc: 'Mirtilo silvestre com leite de castanha e limão.',
             tag: 'Frutas'
         },
         {
-            img: 'assets/img/coco.svg',
+            img: 'https://images.unsplash.com/photo-1497034825429-c343d7c6a68f?auto=format&fit=crop&w=600&q=80',
             nome: 'Coco Synthwave',
             desc: 'Coco queimado com leite de coco e raspas de laranja.',
             tag: 'Premium'
         },
         {
-            img: 'assets/img/pistache.svg',
+            img: 'https://images.unsplash.com/photo-1501443762994-82bd5dace89a?auto=format&fit=crop&w=600&q=80',
             nome: 'Pistache Pixel',
             desc: 'Pistache italiano com leite de arroz e baunilha.',
             tag: 'Premium'
         },
         {
-            img: 'assets/img/banana.svg',
+            img: 'https://images.unsplash.com/photo-1563805042-7684c019e1cb?auto=format&fit=crop&w=600&q=80',
             nome: 'Banana Split 2.0',
             desc: 'Banana caramelizada com cacau e castanha-do-pará.',
             tag: 'Clássico'
