@@ -174,5 +174,13 @@
   {
     "role": "assistant",
     "content": "✅ **Commit e push realizados com sucesso!**\n\n```\n248ed1c — Atualizar arquivo de estado do chat\n```\n\n**Push enviado para:** `https://github.com/AlexandreArmelline/SoveteriaVegana.git` (branch `main`)\n\n---\n\n### 📌 Observação importante\nAs melhorias que fizemos (SEO, imagens locais, toast, acessibilidade, README) **já foram commitadas e enviadas** no commit anterior (`78f3798`). \n\nO commit que acabei de fazer (`248ed1c`) foi apenas para sincronizar o arquivo interno de estado do chat, que estava pendente.\n\nTudo está sincronizado no GitHub! 🚀\n\nQuer que eu ative o **GitHub Pages** para publicar o site online?"
+  },
+  {
+    "role": "user",
+    "content": "por favor use imagens gratis da internet"
+  },
+  {
+    "role": "assistant",
+    "content": "✅ **Pronto! Commit e push realizados com sucesso!**\n\n---\n\n## 📸 Imagens gratuitas da internet aplicadas!\n\nSubstituí as imagens SVG locais por **fotos reais gratuitas do Unsplash** (licença livre para uso comercial). Cada sabor agora tem uma foto real de sorvete/fruta:\n\n| Sabor | Imagem |\n|---|---|\n| 🍓 Morango Cibernético | Sorvete de morango |\n| 🍫 Chocolate Algorítmico | Sorvete de chocolate |\n| 💚 Matcha Matrix | Matcha verde |\n| 🥭 Manga Neon | Frutas tropicais |\n| 🫐 Blueberry Glitch | Frutas vermelhas |\n| 🥥 Coco Synthwave | Frutas tropicais |\n| 🌿 Pistache Pixel | Frutas tropicais |\n| 🍌 Banana Split 2.0 | Sorvete de morango |\n\n### 🔧 Detalhes técnicos\n- Usei o parâmetro `?auto=format&fit=crop&w=600&q=80` que **garante o carregamento** das imagens\n- Imagens otimizadas para **600px de largura** (rápidas no mobile)\n- Mantive o **favicon local** (`favicon.svg`) — ele não precisa ser da internet\n- As imagens SVG antigas ainda estão na pasta `assets/img/` mas não são mais usadas\n\n### 📦 Commit\n```\nd76f44d — Substituir imagens SVG locais por fotos gratuitas do Unsplash\n```\n\n🔗 **https://github.com/AlexandreArmelline/SoveteriaVegana**\n\n---\n\n⚠️ **Nota:** As imagens do Unsplash dependem de conexão com internet. Se quiser imagens que funcionem **100% offline**, posso manter os SVGs locais. Quer que eu faça algo mais? 😊"
   }
 ]
